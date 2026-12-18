@@ -1,0 +1,61 @@
+{
+  "capacity": 4,
+  "cases": [
+    {
+      "id": "C-01",
+      "area": "housing",
+      "urgency": 5,
+      "vulnerability": 4,
+      "wait_days": 12,
+      "documents": true
+    },
+    {
+      "id": "C-02",
+      "area": "family",
+      "urgency": 4,
+      "vulnerability": 5,
+      "wait_days": 20,
+      "documents": false
+    },
+    {
+      "id": "C-03",
+      "area": "work",
+      "urgency": 3,
+      "vulnerability": 2,
+      "wait_days": 5,
+      "documents": true
+    },
+    {
+      "id": "C-04",
+      "area": "housing",
+      "urgency": 5,
+      "vulnerability": 5,
+      "wait_days": 30,
+      "documents": true
+    },
+    {
+      "id": "C-05",
+      "area": "consumer",
+      "urgency": 2,
+      "vulnerability": 3,
+      "wait_days": 8,
+      "documents": true
+    },
+    {
+      "id": "C-06",
+      "area": "family",
+      "urgency": 4,
+      "vulnerability": 3,
+      "wait_days": 15,
+      "documents": true
+    },
+    {
+      "id": "C-07",
+      "area": "work",
+      "urgency": 3,
+      "vulnerability": 4,
+      "wait_days": 25,
+      "documents": false
+    }
+  ]
+}
