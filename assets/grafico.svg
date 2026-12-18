@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="318" viewBox="0 0 760 318"><rect width="100%" height="100%" fill="#0b1120"/><text x="30" y="40" fill="#fff" font-size="22" font-family="sans-serif">ARA 1598 — Community Legal Clinic Planner</text>
+<text x="30" y="88" fill="#e2e8f0" font-size="15">cases</text><rect x="230" y="70" width="420" height="26" rx="13" fill="#34d399"/><text x="665" y="88" fill="#fff" font-size="15">7</text>
+<text x="30" y="140" fill="#e2e8f0" font-size="15">scheduled</text><rect x="230" y="122" width="240" height="26" rx="13" fill="#34d399"/><text x="485" y="140" fill="#fff" font-size="15">4</text>
+<text x="30" y="192" fill="#e2e8f0" font-size="15">waitlist</text><rect x="230" y="174" width="180" height="26" rx="13" fill="#34d399"/><text x="425" y="192" fill="#fff" font-size="15">3</text>
+<text x="30" y="244" fill="#e2e8f0" font-size="15">capacity</text><rect x="230" y="226" width="240" height="26" rx="13" fill="#34d399"/><text x="485" y="244" fill="#fff" font-size="15">4</text>
+</svg>
